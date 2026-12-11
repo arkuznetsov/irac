@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest]
+        os: [ubuntu-22.04]
         oscript_version: ['2.2.1']
         package_mask: ["irac-*.ospx"]
     steps:
